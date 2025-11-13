@@ -1,0 +1,15 @@
+.campaigns-page {
+  max-width: 1600px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.rate {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}

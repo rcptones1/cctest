@@ -1,0 +1,66 @@
+.reports-page {
+  max-width: 1600px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: #e9ecef;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.property-type {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.property-type.commercial {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.property-type.industrial {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.property-type.residential {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.scheduled-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #28a745;
+  color: white;
+  border-radius: 12px;
+  font-size: 11px;
+  margin-right: 5px;
+}
+
+.status-draft {
+  background-color: #6c757d;
+  color: white;
+}
+
+.status-generating {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.status-completed {
+  background-color: #28a745;
+  color: white;
+}
+
+.status-failed {
+  background-color: #dc3545;
+  color: white;
+}

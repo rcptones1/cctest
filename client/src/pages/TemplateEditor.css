@@ -1,0 +1,72 @@
+.template-editor-page {
+  max-width: 1600px;
+}
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.editor-layout.has-preview {
+  grid-template-columns: 1fr 400px;
+}
+
+.editor-main .card {
+  padding: 30px;
+}
+
+.editor-sidebar {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.preview-container {
+  margin-top: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background: #f8f9fa;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.preview-subject {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.preview-content {
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+  min-height: 200px;
+}
+
+.preview-content h1,
+.preview-content h2,
+.preview-content h3 {
+  margin-top: 0;
+}
+
+.preview-content p {
+  line-height: 1.6;
+}
+
+.preview-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1200px) {
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .editor-sidebar {
+    position: relative;
+    top: 0;
+  }
+}
